@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Successful - ShopEasy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.success-box{
+
+    background:white;
+    width:500px;
+    max-width:90%;
+    padding:40px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+
+}
+
+.success-icon{
+
+    font-size:80px;
+    color:green;
+
+}
+
+h1{
+
+    color:#28a745;
+    margin-top:15px;
+
+}
+
+p{
+
+    margin-top:20px;
+    font-size:20px;
+    color:#555;
+
+}
+
+#orderTotal{
+
+    margin-top:25px;
+    color:#2874f0;
+    font-size:28px;
+    font-weight:bold;
+
+}
+
+button{
+
+    margin-top:35px;
+    width:100%;
+    padding:15px;
+    background:#2874f0;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:20px;
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#0b5ed7;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="success-box">
+
+<div class="success-icon">
+✅
+</div>
+
+<h1>Order Placed Successfully!</h1>
+
+<p>
+Thank you for shopping with <b>ShopEasy</b>.
+</p>
+
+<p>
+Your order has been confirmed.
+</p>
+
+<p>
+Estimated Delivery :
+<b>2 - 4 Business Days</b>
+</p>
+
+<div id="orderTotal">
+Order Total : ₹0
+</div>
+
+<button onclick="goHome()">
+Continue Shopping
+</button>
+
+</div>
+
+<script>
+
+let total = localStorage.getItem("orderTotal") || 0;
+
+document.getElementById("orderTotal").innerHTML =
+"Order Total : ₹" + Number(total).toLocaleString();
+
+function goHome(){
+
+    window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>
